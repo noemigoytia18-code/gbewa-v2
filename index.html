@@ -1,42 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- =========================
+         BASIC META
+    ========================== -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Gbewa | Your Favourite Offa Meals, Delivered Fast</title>
-    <meta name="description" content="Gbewa connects you with the best local restaurants in Offa. Order delicious Nigerian meals and get them delivered quickly.">
+    <title>Gbewa | Your Favourite Offa Meals, Delivered Fast.</title>
 
-    <!-- Google Fonts -->
+    <meta name="description"
+          content="Order delicious Nigerian meals from the best restaurants in Offa. Fast delivery to your home, office or campus.">
+
+    <meta name="keywords"
+          content="Gbewa, Offa food delivery, Nigerian food, Item7, Iya Saheed, Unique Kitchen, Delight Kitchen">
+
+    <meta name="author" content="Gbewa">
+
+    <!-- =========================
+         GOOGLE FONTS
+    ========================== -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- =========================
+         FONT AWESOME
+    ========================== -->
     <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- CSS -->
+    <!-- =========================
+         CSS
+    ========================== -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- =========================
+         FAVICON
+    ========================== -->
+    <link rel="icon" href="images/logo.png">
+
 </head>
 
 <body>
+    <!-- =========================================
+             PAGE LOADER
+========================================= -->
 
-<!-- ================= HEADER ================= -->
+<div id="loader">
 
-<header class="header">
+    <div class="loader-content">
 
-    <div class="container">
+        <img src="images/logo.png"
+             alt="Gbewa Logo"
+             class="loader-logo">
+
+        <h1>Gbewa</h1>
+
+        <p>Preparing your next delicious meal...</p>
+
+        <div class="loader-bar">
+
+            <div class="loader-progress"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     HEADER
+========================== -->
+
+<header id="header" class="header">
+
+    <div class="container nav-container">
 
         <a href="index.html" class="logo">
 
             <img src="images/logo.png" alt="Gbewa Logo">
 
-            <div>
-                <h2>Gbewa</h2>
-                <span>Your Favourite Offa Meals</span>
-            </div>
+            <span>Gbewa</span>
 
         </a>
 
@@ -44,131 +96,163 @@
 
             <ul class="nav-links">
 
-                <li><a class="active" href="index.html">Home</a></li>
-
-                <li><a href="restaurants.html">Your Spot</a></li>
-
-                <li><a href="meals.html">Meals</a></li>
-
-                <li><a href="about.html">About</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#restaurants">Restaurants</a></li>
+                <li><a href="#meals">Meals</a></li>
+                <li><a href="#contact">Contact</a></li>
 
             </ul>
 
         </nav>
 
-        <div class="header-right">
+        <button class="menu-toggle" id="menu-toggle">
 
-            <a href="#" class="cart-btn">
+            <i class="fa-solid fa-bars"></i>
 
-                <i class="fa-solid fa-cart-shopping"></i>
-
-                <span class="cart-count">0</span>
-
-            </a>
-
-            <a href="#" class="order-btn">
-
-                Order Now
-
-            </a>
-
-            <button class="mobile-menu">
-
-                <i class="fa-solid fa-bars"></i>
-
-            </button>
-
-        </div>
+        </button>
 
     </div>
 
 </header>
 
-<!-- ================= HERO ================= -->
 
-<section class="hero">
+<a href="restaurant.html" class="btn btn-primary">
+    View Menu
+</a>
+
+
+
+<!-- =========================================
+                HERO SECTION
+========================================= -->
+
+<section id="hero" class="hero">
 
     <div class="container hero-container">
 
-        <div class="hero-text">
+        <!-- LEFT CONTENT -->
+
+        <div class="hero-content">
 
             <span class="hero-badge">
-
-                🚀 Delivering Happiness Across Offa
-
+                <i class="fa-solid fa-location-dot"></i>
+                Proudly Serving Offa, Kwara State
             </span>
 
             <h1>
-
-                Food.<br>
-                Delivered.<br>
-                <span>Beautifully.</span>
-
+                Your Favourite
+                <span>Local Meals</span>
+                Delivered Fast.
             </h1>
 
             <p>
 
-                Gbewa connects you with the best local restaurants in Offa.
-                Order your favourite Nigerian meals and get them delivered
-                quickly to your home, office or campus.
+                Discover trusted local restaurants, order your favourite
+                Nigerian dishes, and have them delivered fresh to your
+                doorstep by Gbewa.
 
             </p>
 
             <div class="hero-buttons">
 
-                <a href="restaurants.html" class="btn-primary">
+                <a href="#restaurants" class="btn btn-primary">
 
-                    Order Food
+                    Order Now
 
                 </a>
 
-                <a href="restaurants.html" class="btn-outline">
+                <a href="#how" class="btn btn-outline">
 
-                    Explore Restaurants
+                    How It Works
 
                 </a>
 
             </div>
 
-            <form class="search-box">
+            <div class="hero-features">
 
-                <input
-                    type="text"
-                    placeholder="Search meals or restaurants">
+                <div>
 
-                <button>
+                    <i class="fa-solid fa-circle-check"></i>
 
-                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Trusted Restaurants
 
-                </button>
+                </div>
 
-            </form>
+                <div>
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                    Fast Delivery
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-utensils"></i>
+
+                    Fresh Meals
+
+                </div>
+
+            </div>
 
         </div>
+
+        <!-- RIGHT CONTENT -->
 
         <div class="hero-image">
 
             <img
                 src="images/hero-food.png"
-                alt="Nigerian Meal">
+                alt="Delicious Nigerian meal served by Gbewa">
 
-            <div class="floating-card rating">
+            <!-- Delivery -->
 
-                ⭐ 4.9 Rating
+            <div class="floating-card delivery-card">
+
+                <i class="fa-solid fa-motorcycle"></i>
+
+                <div>
+
+                    <strong>20–30 min</strong>
+
+                    <span>Average Delivery</span>
+
+                </div>
 
             </div>
 
-            <div class="floating-card trending">
+            <!-- Rating -->
 
-                🔥 Trending Today
+            <div class="floating-card rating-card">
+
+                <i class="fa-solid fa-star"></i>
+
+                <div>
+
+                    <strong>4.9 Rating</strong>
+
+                    <span>Customer Reviews</span>
+
+                </div>
 
             </div>
 
-            <div class="floating-card delivery">
+            <!-- Fresh -->
 
-                🛵 Live Delivery
+            <div class="floating-card fresh-card">
+
+                <i class="fa-solid fa-fire"></i>
+
+                <div>
+
+                    <strong>Fresh Today</strong>
+
+                    <span>Prepared Daily</span>
+
+                </div>
 
             </div>
 
@@ -177,125 +261,407 @@
     </div>
 
 </section>
-<!-- ================= FEATURED RESTAURANTS ================= -->
 
-<section class="featured-restaurants">
+
+
+
+  <!-- =========================================
+            FOOD CATEGORIES
+========================================= -->
+
+<section class="categories">
 
     <div class="container">
 
         <div class="section-title">
 
-            <span>Our Partners</span>
+            <span>Browse by Category</span>
 
-            <h2>Featured Restaurants</h2>
+            <h2>What Are You Craving Today?</h2>
 
             <p>
-                Discover trusted local eateries serving your favourite meals across Offa.
+
+                Explore your favourite Nigerian meals from trusted restaurants
+                across Offa.
+
+            </p>
+
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <i class="fa-solid fa-bowl-rice"></i>
+                <h3>Rice</h3>
+                <span>25+ Meals</span>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-drumstick-bite"></i>
+                <h3>Chicken</h3>
+                <span>18+ Meals</span>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-fire"></i>
+                <h3>Grills</h3>
+                <span>15+ Meals</span>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-mug-hot"></i>
+                <h3>Soups</h3>
+                <span>22+ Meals</span>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-glass-water"></i>
+                <h3>Drinks</h3>
+                <span>30+ Options</span>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-utensils"></i>
+                <h3>Swallow</h3>
+                <span>16+ Meals</span>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-burger"></i>
+                <h3>Snacks</h3>
+                <span>20+ Items</span>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-ice-cream"></i>
+                <h3>Desserts</h3>
+                <span>12+ Treats</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- =========================================
+        FEATURED RESTAURANTS
+========================================= -->
+
+<section id="restaurants" class="restaurants">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Featured Restaurants</span>
+
+            <h2>Choose Your Favourite Spot</h2>
+
+            <p>
+                Discover trusted restaurants in Offa serving delicious
+                Nigerian meals, freshly prepared and delivered fast.
             </p>
 
         </div>
 
         <div class="restaurant-grid">
 
-            <!-- Item7 -->
+            <!-- ITEM7 -->
 
-            <div class="restaurant-card">
+            <article class="restaurant-card">
 
-                <img src="images/restaurants/item7.jpg" alt="Item7">
+                <div class="restaurant-image">
+
+                    <img src="images/restaurants/item7.jpg"
+                        alt="Item7 Restaurant">
+
+                    <button class="favorite-btn">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
 
                 <div class="restaurant-content">
 
-                    <h3>Item7</h3>
+                    <div class="restaurant-top">
 
-                    <p>⭐ 4.8 • 20-30 mins</p>
+                        <h3>Item7</h3>
 
-                    <a href="restaurants.html" class="card-btn">
+                        <span class="rating">⭐ 4.8</span>
+
+                    </div>
+
+                    <p>Rice • Grills • Swallow • Drinks</p>
+
+                    <div class="restaurant-info">
+
+                        <span>
+                            <i class="fa-solid fa-clock"></i>
+                            20–30 mins
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Offa
+                        </span>
+
+                    </div>
+
+                    <a href="restaurant.html" class="btn btn-primary">
+
                         View Menu
+
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
-            <!-- Iya Saheed -->
 
-            <div class="restaurant-card">
+            <!-- IYA SAHEED -->
 
-                <img src="images/restaurants/iyasaheed.jpg" alt="Iya Saheed">
+            <article class="restaurant-card">
+
+                <div class="restaurant-image">
+
+                    <img src="images/restaurants/iya-saheed.jpg"
+                        alt="Iya Saheed">
+
+                    <button class="favorite-btn">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
 
                 <div class="restaurant-content">
 
-                    <h3>Iya Saheed</h3>
+                    <div class="restaurant-top">
 
-                    <p>⭐ 4.9 • 15-25 mins</p>
+                        <h3>Iya Saheed</h3>
 
-                    <a href="restaurants.html" class="card-btn">
+                        <span class="rating">⭐ 4.7</span>
+
+                    </div>
+
+                    <p>Amala • Soups • Drinks</p>
+
+                    <div class="restaurant-info">
+
+                        <span>
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            15–25 mins
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Offa
+
+                        </span>
+
+                    </div>
+
+                    <a href="restaurant.html" class="btn btn-primary">
+
                         View Menu
+
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
-            <!-- Unique Kitchen -->
 
-            <div class="restaurant-card">
+            <!-- DELIGHT KITCHEN -->
 
-                <img src="images/restaurants/unique.jpg" alt="Unique Kitchen">
+            <article class="restaurant-card">
+
+                <div class="restaurant-image">
+
+                    <img src="images/restaurants/delight-kitchen.jpg"
+                        alt="Delight Kitchen">
+
+                    <button class="favorite-btn">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
 
                 <div class="restaurant-content">
 
-                    <h3>Unique Kitchen</h3>
+                    <div class="restaurant-top">
 
-                    <p>⭐ 4.7 • 25 mins</p>
+                        <h3>Delight Kitchen</h3>
 
-                    <a href="restaurants.html" class="card-btn">
+                        <span class="rating">⭐ 4.9</span>
+
+                    </div>
+
+                    <p>Jollof • Fried Rice • Local Meals</p>
+
+                    <div class="restaurant-info">
+
+                        <span>
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            20–35 mins
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Offa
+
+                        </span>
+
+                    </div>
+
+                    <a href="restaurant.html" class="btn btn-primary">
+
                         View Menu
+
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
-            <!-- Delight Kitchen -->
 
-            <div class="restaurant-card">
+            <!-- UNIQUE KITCHEN -->
 
-                <img src="images/restaurants/delight.jpg" alt="Delight Kitchen">
+            <article class="restaurant-card">
+
+                <div class="restaurant-image">
+
+                    <img src="images/restaurants/unique-kitchen.jpg"
+                        alt="Unique Kitchen">
+
+                    <button class="favorite-btn">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
 
                 <div class="restaurant-content">
 
-                    <h3>Delight Kitchen</h3>
+                    <div class="restaurant-top">
 
-                    <p>⭐ 4.8 • 20 mins</p>
+                        <h3>Unique Kitchen</h3>
 
-                    <a href="restaurants.html" class="card-btn">
+                        <span class="rating">⭐ 4.8</span>
+
+                    </div>
+
+                    <p>Rice • Soups • Drinks</p>
+
+                    <div class="restaurant-info">
+
+                        <span>
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            20–30 mins
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Offa
+
+                        </span>
+
+                    </div>
+
+                    <a href="restaurant.html" class="btn btn-primary">
+
                         View Menu
+
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
-            <!-- Arikky Foods -->
 
-            <div class="restaurant-card">
+            <!-- ARIKKY FOODS -->
 
-                <img src="images/restaurants/arikky.jpg" alt="Arikky Foods">
+            <article class="restaurant-card">
+
+                <div class="restaurant-image">
+
+                    <img src="images/restaurants/arikky-foods.jpg"
+                        alt="Arikky Foods">
+
+                    <button class="favorite-btn">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
 
                 <div class="restaurant-content">
 
-                    <h3>Arikky Foods</h3>
+                    <div class="restaurant-top">
 
-                    <p>⭐ 4.9 • 18 mins</p>
+                        <h3>Arikky Foods</h3>
 
-                    <a href="restaurants.html" class="card-btn">
+                        <span class="rating">⭐ 4.6</span>
+
+                    </div>
+
+                    <p>Rice • Snacks • Shawarma</p>
+
+                    <div class="restaurant-info">
+
+                        <span>
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            25–35 mins
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Offa
+
+                        </span>
+
+                    </div>
+
+                    <a href="restaurant.html" class="btn btn-primary">
+
                         View Menu
+
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
         </div>
 
@@ -303,7 +669,11 @@
 
 </section>
 
-<!-- ================= POPULAR MEALS ================= -->
+
+
+<!--==================================
+POPULAR MEALS
+===================================-->
 
 <section class="popular-meals">
 
@@ -313,51 +683,51 @@
 
             <span>Popular Meals</span>
 
-            <h2>What Everyone Is Ordering</h2>
+            <h2>Freshly Prepared Every Day</h2>
+
+            <p>
+                Discover customer favourites from our partner restaurants.
+            </p>
 
         </div>
 
         <div class="meal-grid">
 
-            <div class="meal-card">
+            <article class="meal-card">
 
-                <img src="images/meals/amala.jpg" alt="Amala">
+                <img src="images/meals/amala.jpg"
+                     alt="Amala and Ewedu">
 
-                <h3>Amala & Ewedu</h3>
+                <div class="meal-content">
 
-                <p>₦2,500</p>
+                    <div class="meal-header">
 
-            </div>
+                        <h3>Amala & Ewedu</h3>
 
-            <div class="meal-card">
+                        <span class="meal-price">₦2,500</span>
 
-                <img src="images/meals/jollof.jpg" alt="Jollof Rice">
+                    </div>
 
-                <h3>Jollof Rice</h3>
+                    <p>
+                        Soft amala served with fresh ewedu,
+                        gbegiri and assorted meat.
+                    </p>
 
-                <p>₦2,000</p>
+                    <div class="meal-footer">
 
-            </div>
+                        <span>⭐ 4.9</span>
 
-            <div class="meal-card">
+                        <button class="btn btn-primary">
 
-                <img src="images/meals/fried-rice.jpg" alt="Fried Rice">
+                            Add to Cart
 
-                <h3>Fried Rice</h3>
+                        </button>
 
-                <p>₦2,200</p>
+                    </div>
 
-            </div>
+                </div>
 
-            <div class="meal-card">
-
-                <img src="images/meals/ofada.jpg" alt="Ofada Rice">
-
-                <h3>Ofada Rice</h3>
-
-                <p>₦2,800</p>
-
-            </div>
+            </article>
 
         </div>
 
@@ -365,50 +735,53 @@
 
 </section>
 
-<!-- ================= WHY CHOOSE GBEWA ================= -->
 
-<section class="features">
+
+<!-- =========================================
+          WHY CHOOSE GBEWA
+========================================= -->
+
+<section class="why-gbewa">
 
     <div class="container">
 
         <div class="section-title">
 
-            <span>Why Choose Us</span>
+            <span>Why Choose Gbewa</span>
 
-            <h2>Why People Love Gbewa</h2>
+            <h2>Fast, Reliable & Made for Offa</h2>
+
+            <p>
+                We connect customers with trusted local restaurants while
+                making ordering simple, secure, and enjoyable.
+            </p>
 
         </div>
 
-        <div class="feature-grid">
+        <div class="features-grid">
 
-            <div class="feature-box">
-
+            <div class="feature-card">
                 <i class="fa-solid fa-bolt"></i>
-
                 <h3>Fast Delivery</h3>
-
-                <p>Meals delivered quickly anywhere within Offa.</p>
-
+                <p>Quick delivery from trusted restaurants to your doorstep.</p>
             </div>
 
-            <div class="feature-box">
-
-                <i class="fa-solid fa-utensils"></i>
-
-                <h3>Fresh Meals</h3>
-
-                <p>Prepared fresh by trusted local restaurants.</p>
-
+            <div class="feature-card">
+                <i class="fa-solid fa-shield-heart"></i>
+                <h3>Trusted Restaurants</h3>
+                <p>Only verified restaurants committed to quality and hygiene.</p>
             </div>
 
-            <div class="feature-box">
+            <div class="feature-card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>Easy Ordering</h3>
+                <p>Browse, choose, and order in just a few clicks.</p>
+            </div>
 
-                <i class="fa-solid fa-credit-card"></i>
-
-                <h3>Secure Payments</h3>
-
-                <p>Safe and convenient payment options.</p>
-
+            <div class="feature-card">
+                <i class="fa-solid fa-headset"></i>
+                <h3>Customer Support</h3>
+                <p>We're here to help whenever you need assistance.</p>
             </div>
 
         </div>
@@ -417,7 +790,11 @@
 
 </section>
 
-<!-- ================= HOW IT WORKS ================= -->
+
+
+<!--==================================
+HOW IT WORKS
+===================================-->
 
 <section class="how-it-works">
 
@@ -425,41 +802,66 @@
 
         <div class="section-title">
 
-            <span>Simple Process</span>
+            <span>How It Works</span>
 
-            <h2>How Gbewa Works</h2>
+            <h2>Ordering Food Has Never Been Easier</h2>
+
+            <p>
+
+                Three simple steps from choosing your favourite meal to
+                enjoying it wherever you are.
+
+            </p>
 
         </div>
 
-        <div class="steps">
+        <div class="steps-grid">
 
-            <div class="step">
+            <div class="step-card">
 
                 <div class="step-number">1</div>
 
-                <h3>Choose Restaurant</h3>
+                <i class="fa-solid fa-store"></i>
 
-                <p>Select your favourite restaurant.</p>
+                <h3>Choose a Restaurant</h3>
+
+                <p>
+
+                    Browse trusted restaurants and discover their menus.
+
+                </p>
 
             </div>
 
-            <div class="step">
+            <div class="step-card">
 
                 <div class="step-number">2</div>
 
-                <h3>Choose Meal</h3>
+                <i class="fa-solid fa-utensils"></i>
 
-                <p>Pick your favourite dishes.</p>
+                <h3>Select Your Meal</h3>
+
+                <p>
+
+                    Add your favourite meals and drinks to your cart.
+
+                </p>
 
             </div>
 
-            <div class="step">
+            <div class="step-card">
 
                 <div class="step-number">3</div>
 
-                <h3>Enjoy Delivery</h3>
+                <i class="fa-solid fa-motorcycle"></i>
 
-                <p>Relax while we deliver your food.</p>
+                <h3>Fast Delivery</h3>
+
+                <p>
+
+                    Sit back while Gbewa delivers your order quickly.
+
+                </p>
 
             </div>
 
@@ -468,7 +870,14 @@
     </div>
 
 </section>
-<!-- ================= TESTIMONIALS ================= -->
+
+<!-- =========================
+     TESTIMONIALS
+========================== -->
+
+<!-- =========================================
+            TESTIMONIALS
+========================================= -->
 
 <section class="testimonials">
 
@@ -476,81 +885,124 @@
 
         <div class="section-title">
 
-            <span>Testimonials</span>
+            <span>Happy Customers</span>
 
-            <h2>What Our Customers Say</h2>
+            <h2>What People Are Saying</h2>
 
-            <p>Trusted by food lovers across Offa.</p>
+            <p>
+
+                Real experiences from customers who trust Gbewa
+                for fast and reliable food delivery.
+
+            </p>
 
         </div>
 
         <div class="testimonial-grid">
 
-            <div class="testimonial-card">
+            <!-- TESTIMONIAL 1 -->
 
-                <div class="stars">★★★★★</div>
+            <article class="testimonial-card">
 
-                <p>
-                    "Gbewa has completely changed how I order food.
-                    Delivery is always fast and my meals arrive hot."
-                </p>
+                <div class="testimonial-header">
 
-                <div class="customer">
-
-                    <img src="images/customers/customer1.jpg" alt="Customer">
+                    <img src="images/testimonials/user1.jpg"
+                        alt="Customer">
 
                     <div>
-                        <h4>Mary A.</h4>
-                        <span>Offa</span>
+
+                        <h3>Amina Yusuf</h3>
+
+                        <span>University Student</span>
+
                     </div>
 
                 </div>
 
-            </div>
+                <div class="stars">
 
-            <div class="testimonial-card">
+                    ⭐⭐⭐⭐⭐
 
-                <div class="stars">★★★★★</div>
+                </div>
 
                 <p>
-                    "The restaurants are amazing and the ordering process
-                    is incredibly simple."
+
+                    "Gbewa makes ordering food so easy. My meals always
+                    arrive hot and on time."
+
                 </p>
 
-                <div class="customer">
+            </article>
 
-                    <img src="images/customers/customer2.jpg" alt="Customer">
+
+            <!-- TESTIMONIAL 2 -->
+
+            <article class="testimonial-card">
+
+                <div class="testimonial-header">
+
+                    <img src="images/testimonials/user2.jpg"
+                        alt="Customer">
 
                     <div>
-                        <h4>Abdul R.</h4>
-                        <span>Offa</span>
+
+                        <h3>Tunde Ade</h3>
+
+                        <span>Business Owner</span>
+
                     </div>
 
                 </div>
 
-            </div>
+                <div class="stars">
 
-            <div class="testimonial-card">
+                    ⭐⭐⭐⭐⭐
 
-                <div class="stars">★★★★★</div>
+                </div>
 
                 <p>
-                    "Professional service and excellent customer support.
-                    Highly recommended."
+
+                    "The interface is beautiful and the restaurants
+                    are excellent. Highly recommended."
+
                 </p>
 
-                <div class="customer">
+            </article>
 
-                    <img src="images/customers/customer3.jpg" alt="Customer">
+
+            <!-- TESTIMONIAL 3 -->
+
+            <article class="testimonial-card">
+
+                <div class="testimonial-header">
+
+                    <img src="images/testimonials/user3.jpg"
+                        alt="Customer">
 
                     <div>
-                        <h4>Sarah O.</h4>
-                        <span>Offa</span>
+
+                        <h3>Grace Ibrahim</h3>
+
+                        <span>Teacher</span>
+
                     </div>
 
                 </div>
 
-            </div>
+                <div class="stars">
+
+                    ⭐⭐⭐⭐⭐
+
+                </div>
+
+                <p>
+
+                    "Fast delivery and amazing local meals.
+                    This is exactly what Offa needed."
+
+                </p>
+
+            </article>
 
         </div>
 
@@ -558,26 +1010,99 @@
 
 </section>
 
-<!-- ================= DOWNLOAD APP ================= -->
+<!-- =========================================
+      PARTNER WITH GBEWA
+========================================= -->
 
-<section class="download-app">
+<section class="partner">
 
-    <div class="container download-wrapper">
+    <div class="container partner-container">
 
-        <div class="download-text">
+        <div class="partner-content">
 
-            <span>Mobile App</span>
+            <span class="section-tag">
 
-            <h2>Gbewa App Coming Soon</h2>
+                For Restaurant Owners
+
+            </span>
+
+            <h2>
+
+                Grow Your Restaurant With Gbewa
+
+            </h2>
 
             <p>
-                Order food faster, track deliveries in real time,
-                save your favourite restaurants and enjoy exclusive offers.
+
+                Join our growing network of trusted restaurants and reach
+                more customers across Offa. Increase your visibility,
+                receive more orders, and grow your business with a platform
+                built to support local food businesses.
+
             </p>
 
-            <div class="store-buttons">
+            <div class="partner-buttons">
 
-                <a href="#" class="store-btn">
+                <a href="#" class="btn btn-primary">
+
+                    Become a Partner
+
+                </a>
+
+                <a href="#" class="btn btn-outline">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="partner-image">
+
+            <img src="images/partner-restaurant.png"
+                 alt="Restaurant Partnership">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+            MOBILE APP
+========================================= -->
+
+<section class="mobile-app">
+
+    <div class="container app-container">
+
+        <div class="app-content">
+
+            <span class="section-tag">
+
+                Coming Soon
+
+            </span>
+
+            <h2>
+
+                The Gbewa App Is On The Way
+
+            </h2>
+
+            <p>
+
+                Soon you'll be able to order your favourite meals,
+                track deliveries in real time, save favourites,
+                and enjoy exclusive app-only offers.
+
+            </p>
+
+            <div class="app-buttons">
+
+                <a href="#" class="btn btn-primary">
 
                     <i class="fa-brands fa-google-play"></i>
 
@@ -585,7 +1110,7 @@
 
                 </a>
 
-                <a href="#" class="store-btn">
+                <a href="#" class="btn btn-outline">
 
                     <i class="fa-brands fa-apple"></i>
 
@@ -597,9 +1122,10 @@
 
         </div>
 
-        <div class="download-image">
+        <div class="app-image">
 
-            <img src="images/app-preview.png" alt="Gbewa Mobile App">
+            <img src="images/app-preview.png"
+                 alt="Gbewa Mobile App">
 
         </div>
 
@@ -607,29 +1133,180 @@
 
 </section>
 
-<!-- ================= NEWSLETTER ================= -->
+<!-- =========================
+     NEWSLETTER
+========================== -->
 
 <section class="newsletter">
 
+</section>
+
+<!-- =========================
+     FOOTER
+========================== -->
+
+<!--==================================
+            FOOTER
+===================================-->
+
+<footer class="footer">
+
     <div class="container">
 
-        <div class="newsletter-box">
+        <div class="footer-grid">
 
-            <h2>Stay Updated</h2>
+            <!-- COMPANY -->
 
-            <p>
+            <div class="footer-column">
 
-                Get exclusive offers and new restaurant updates.
+                <a href="index.html" class="footer-logo">
 
-            </p>
+                    <img src="images/logo.png"
+                        alt="Gbewa Logo">
+
+                    <span>Gbewa</span>
+
+                </a>
+
+                <p>
+
+                    Bringing Offa together, one meal at a time.
+
+                    Gbewa connects customers with trusted local restaurants,
+                    making food delivery simple, fast and reliable.
+
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                </div>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="#restaurants">Restaurants</a></li>
+
+                    <li><a href="meals.html">Meals</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- RESTAURANTS -->
+
+            <div class="footer-column">
+
+                <h3>Our Restaurants</h3>
+
+                <ul>
+
+                    <li><a href="#">Item7</a></li>
+
+                    <li><a href="#">Iya Saheed</a></li>
+
+                    <li><a href="#">Delight Kitchen</a></li>
+
+                    <li><a href="#">Unique Kitchen</a></li>
+
+                    <li><a href="#">Arikky Foods</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- CONTACT -->
+
+            <div class="footer-column">
+
+                <h3>Contact Us</h3>
+
+                <ul class="footer-contact">
+
+                    <li>
+
+                        <i class="fas fa-location-dot"></i>
+
+                        Offa, Kwara State
+
+                    </li>
+
+                    <li>
+
+                        <i class="fas fa-phone"></i>
+
+                        +234 XXX XXX XXXX
+
+                    </li>
+
+                    <li>
+
+                        <i class="fas fa-envelope"></i>
+
+                        hello@gbewa.com
+
+                    </li>
+
+                    <li>
+
+                        <i class="fas fa-clock"></i>
+
+                        Mon - Sun | 8:00 AM - 10:00 PM
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- NEWSLETTER -->
+
+        <div class="footer-newsletter">
+
+            <div>
+
+                <h2>Stay Connected</h2>
+
+                <p>
+
+                    Receive updates about new restaurants,
+                    exclusive offers and exciting news.
+
+                </p>
+
+            </div>
 
             <form>
 
                 <input
                     type="email"
-                    placeholder="Enter your email address">
+                    placeholder="Enter your email">
 
-                <button type="submit">
+                <button class="btn btn-primary">
 
                     Subscribe
 
@@ -639,82 +1316,21 @@
 
         </div>
 
-    </div>
+        <!-- FOOTER BOTTOM -->
 
-</section>
-
-<!-- ================= FOOTER ================= -->
-
-<footer>
-
-    <div class="container footer-grid">
-
-        <div>
-
-            <img src="images/logo.png"
-                 alt="Gbewa Logo"
-                 class="footer-logo">
+        <div class="footer-bottom">
 
             <p>
 
-                Your Favourite Offa Meals,
-                Delivered Fast.
+                © 2026 Gbewa. All Rights Reserved.
 
             </p>
 
-        </div>
+            <div>
 
-        <div>
+                <a href="#">Privacy Policy</a>
 
-            <h3>Quick Links</h3>
-
-            <ul>
-
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="restaurants.html">Your Spot</a></li>
-
-                <li><a href="meals.html">Meals</a></li>
-
-                <li><a href="about.html">About</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
-        </div>
-
-        <div>
-
-            <h3>Support</h3>
-
-            <ul>
-
-                <li>Email</li>
-
-                <li>Help Centre</li>
-
-                <li>Privacy Policy</li>
-
-                <li>Terms & Conditions</li>
-
-            </ul>
-
-        </div>
-
-        <div>
-
-            <h3>Follow Us</h3>
-
-            <div class="social-links">
-
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-
-                <a href="#"><i class="fab fa-instagram"></i></a>
-
-                <a href="#"><i class="fab fa-x-twitter"></i></a>
-
-                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#">Terms of Service</a>
 
             </div>
 
@@ -722,25 +1338,10 @@
 
     </div>
 
-    <div class="footer-bottom">
-
-        © 2026 Gbewa. All Rights Reserved.
-
-    </div>
-
 </footer>
 
-<!-- Back To Top -->
-
-<button id="backToTop">
-
-    <i class="fa-solid fa-arrow-up"></i>
-
-</button>
-
-<!-- JavaScript -->
-
 <script src="js/script.js"></script>
+<script src="js/main.js"></script>
 
 </body>
 </html>
